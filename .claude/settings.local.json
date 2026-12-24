@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:sighci.jp)",
+      "WebFetch(domain:www.art-science.org)",
+      "Bash(curl -sL https://www.art-science.org/nicograph/nico2026/index.html -o nico.html)",
+      "Bash(grep -n -o '.\\\\{0,300\\\\}写真撮影.\\\\{0,300\\\\}' nico.html)"
+    ]
+  }
+}
